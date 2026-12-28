@@ -3,30 +3,30 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://automatiza-tu-vida-con-hermes.vercel.app/</loc>
+    <loc>https://automatiza-tu-vida-con-hermes.66.94.104.108.sslip.io/</loc>
     <lastmod>2026-06-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://automatiza-tu-vida-con-hermes.vercel.app/portada.jpg</image:loc>
+      <image:loc>https://automatiza-tu-vida-con-hermes.66.94.104.108.sslip.io/portada.jpg</image:loc>
       <image:title>Portada del libro Automatiza Tu Vida con Hermes Agent</image:title>
       <image:caption>Guía técnica de 59 páginas para crear tu propio agente IA 24/7 en LATAM</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://automatiza-tu-vida-con-hermes.vercel.app/afiliados.html</loc>
+    <loc>https://automatiza-tu-vida-con-hermes.66.94.104.108.sslip.io/afiliados.html</loc>
     <lastmod>2026-06-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://automatiza-tu-vida-con-hermes.vercel.app/privacidad.html</loc>
+    <loc>https://automatiza-tu-vida-con-hermes.66.94.104.108.sslip.io/privacidad.html</loc>
     <lastmod>2026-06-18</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://automatiza-tu-vida-con-hermes.vercel.app/terminos.html</loc>
+    <loc>https://automatiza-tu-vida-con-hermes.66.94.104.108.sslip.io/terminos.html</loc>
     <lastmod>2026-06-18</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>

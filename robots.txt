@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://automatiza-tu-vida-con-hermes.vercel.app/sitemap.xml
+Sitemap: https://automatiza-tu-vida-con-hermes.66.94.104.108.sslip.io/sitemap.xml
